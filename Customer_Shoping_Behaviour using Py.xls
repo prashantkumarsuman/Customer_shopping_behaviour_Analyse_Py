@@ -1,0 +1,16 @@
+Customer_ID,Customer_Name,Age,Gender,City,Category,Purchase_Amount,Payment_Mode,Purchase_Date
+101,Rahul,25,Male,Delhi,Electronics,5000,UPI,2026-01-05
+102,Amit,32,Male,Mumbai,Clothing,2500,Card,2026-01-10
+103,Priya,28,Female,Pune,Beauty,1500,Cash,2026-01-15
+104,Neha,40,Female,Delhi,Electronics,8000,UPI,2026-02-02
+105,Ravi,35,Male,Mumbai,Clothing,3000,Card,2026-02-08
+106,Karan,22,Male,Pune,Beauty,1200,Cash,2026-02-15
+107,Pooja,29,Female,Delhi,Electronics,6500,UPI,2026-03-01
+108,Vikas,45,Male,Mumbai,Clothing,4000,Card,2026-03-10
+109,Anjali,31,Female,Pune,Beauty,1800,Cash,2026-03-15
+110,Mohit,38,Male,Delhi,Electronics,7500,UPI,2026-04-05
+111,Sneha,26,Female,Mumbai,Clothing,3500,Card,2026-04-12
+112,Arjun,42,Male,Pune,Beauty,2000,UPI,2026-04-20
+113,Riya,24,Female,Delhi,Electronics,5500,Cash,2026-05-02
+114,Varun,36,Male,Mumbai,Clothing,4500,Card,2026-05-10
+115,Meera,30,Female,Pune,Beauty,2200,UPI,2026-05-18
